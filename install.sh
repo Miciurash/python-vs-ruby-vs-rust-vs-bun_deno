@@ -7,7 +7,10 @@ if [ "$(which venv/bin/uv)" == "" ]; then
 fi
 venv/bin/uv python install $PY_VERSIONS
 
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-nvm install $NODE_VERSION
+mise install node@$NODE_VERSION
+
+for VERSION in $RUBY_VERSIONS; do
+  mise install ruby@$VERSION
+done
 
 rustup update

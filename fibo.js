@@ -8,7 +8,7 @@ const fibo = n => {
 }
 
 const label = process.argv[2];
-const n = process.argv[3];
+const n = process.argv[4];
 let sum = 0;
 for (let i = 0; i < 3; i++) {
   const start = Number(process.hrtime.bigint() / 100000n) / 10000;

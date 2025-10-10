@@ -19,7 +19,7 @@ fn bubble(arr: &mut Vec<u32>) -> &mut Vec<u32> {
 pub fn main() {
     let args: Vec<String> = env::args().collect();
     let label = args[1].clone();
-    let n: u32 = args[2].parse().unwrap();
+    let n: u32 = args[3].parse().unwrap();
     let mut f = File::open("/dev/urandom").unwrap();
     let mut buf = [0u8; 4];
     let mut sum: f64 = 0.0;

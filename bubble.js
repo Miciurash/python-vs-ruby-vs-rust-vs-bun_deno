@@ -15,7 +15,7 @@ const getRandomInt = max => {
 }
 
 const label = process.argv[2];
-const n = process.argv[3];
+const n = process.argv[4];
 let sum = 0;
 for (let i = 0; i < 3; i++) {
   const arr = Array.from({length: n}, _ => getRandomInt(n));
