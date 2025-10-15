@@ -11,9 +11,9 @@ const label = process.argv[2];
 const n = process.argv[3];
 let sum = 0;
 for (let i = 0; i < 3; i++) {
-  const start = Number(process.hrtime.bigint() / 100000n) / 10000;
+  const start = performance.now();
   fibo(n);
-  const end = Number(process.hrtime.bigint() / 100000n) / 10000;
-  sum += end - start;
+  const end = performance.now();
+  sum += (end - start) / 1000;  // convert milliseconds to seconds
 }
-console.log(parseInt(sum / 3 * 10000) / 10000, label);
+console.log((sum / 3).toFixed(9), label);

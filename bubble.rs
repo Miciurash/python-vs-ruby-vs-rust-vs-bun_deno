@@ -34,5 +34,5 @@ pub fn main() {
         let dur = start.elapsed();
         sum += dur.as_secs_f64();
     }
-    println!("{:.4} {}", sum / 3.0, label);
+    println!("{:.9} {}", sum / 3.0, label);
 }
