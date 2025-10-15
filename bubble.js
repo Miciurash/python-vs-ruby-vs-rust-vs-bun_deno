@@ -18,7 +18,7 @@ const label = process.argv[2];
 const n = process.argv[3];
 let sum = 0;
 for (let i = 0; i < 3; i++) {
-  const arr = Array.from({length: n}, _ => getRandomInt(n));
+  const arr = Array.from({ length: n }, _ => getRandomInt(n));
   const start = performance.now();
   bubble(arr);
   const end = performance.now();
